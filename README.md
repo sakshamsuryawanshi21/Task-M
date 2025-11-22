@@ -31,10 +31,7 @@ Fixed dashboard layout (no scrolling for main page)
 
 Real-time updates after Create/Update/Delete
 
-📌 Screenshot Placeholder (Tasks Page)
-➡️ Put your screenshot here
 
-[PLACE YOUR TASKS PAGE SCREENSHOT HERE]
 
 📜 Audit Logs
 
@@ -135,7 +132,7 @@ project/
 
 🎬 Demo Video (Required)
 
-Provide a 3–5 minute demo showing:
+https://www.loom.com/share/347df64c629448f992b9480d025a80cb
 
 CRUD operations
 

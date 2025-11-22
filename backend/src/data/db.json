@@ -31,10 +31,16 @@
       "createdAt": "2025-11-22T08:21:44.357Z"
     },
     {
-      "id": "c1e7d534-08ef-4bcf-91a2-91db6c3c1782",
-      "title": "Hello",
-      "description": "this is me",
-      "createdAt": "2025-11-22T09:04:23.669Z"
+      "id": "dfd14839-5a42-46c2-8eac-b8c44943e09e",
+      "title": "introduction",
+      "description": "hey there",
+      "createdAt": "2025-11-22T13:55:41.152Z"
+    },
+    {
+      "id": "09c0b942-e04f-4356-b313-5ab319a4833f",
+      "title": "Content of ai",
+      "description": "ai is important",
+      "createdAt": "2025-11-22T14:01:04.073Z"
     }
   ],
   "logs": [
@@ -796,6 +802,39 @@
         "title": "Hello",
         "description": "this is me"
       }
+    },
+    {
+      "timestamp": "2025-11-22T13:55:41.152Z",
+      "action": "Create Task",
+      "taskId": "dfd14839-5a42-46c2-8eac-b8c44943e09e",
+      "updatedContent": {
+        "title": "introduction",
+        "description": "hey there"
+      }
+    },
+    {
+      "timestamp": "2025-11-22T14:01:04.073Z",
+      "action": "Create Task",
+      "taskId": "09c0b942-e04f-4356-b313-5ab319a4833f",
+      "updatedContent": {
+        "title": "Content of ai",
+        "description": "ai is important"
+      }
+    },
+    {
+      "timestamp": "2025-11-22T14:01:43.133Z",
+      "action": "Update Task",
+      "taskId": "c1e7d534-08ef-4bcf-91a2-91db6c3c1782",
+      "updatedContent": {
+        "title": "Hello",
+        "description": "this is Saksham Suryawanshi"
+      }
+    },
+    {
+      "timestamp": "2025-11-22T14:01:55.217Z",
+      "action": "Delete Task",
+      "taskId": "c1e7d534-08ef-4bcf-91a2-91db6c3c1782",
+      "updatedContent": null
     }
   ]
 }
