@@ -1,4 +1,3 @@
-📄 README.md (Copy & Paste)
 Task Manager Dashboard
 
 A full-stack Task Manager application built as part of the QCecuring Technologies Full-Stack Developer Assessment.
