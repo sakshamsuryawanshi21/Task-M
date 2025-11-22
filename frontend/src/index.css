@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+
+
+
+
+
+
+
+/* Bomb shaking before blast */
+@keyframes bombShake {
+  0%, 100% { transform: translate(0,0) rotate(0deg); }
+  20% { transform: translate(-8px, 4px) rotate(3deg); }
+  40% { transform: translate(6px, -5px) rotate(-3deg); }
+  60% { transform: translate(-6px, 3px) rotate(2deg); }
+  80% { transform: translate(5px, -4px) rotate(-2deg); }
+}
+
+/* Flash explosion */
+@keyframes blastFlash {
+  0% { opacity: 0; }
+  50% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+/* Sparkle burst across HALF the screen */
+@keyframes sparkleBurst {
+  0% {
+    transform: scale(0.2);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(8);
+    opacity: 0;
+  }
+}
+
+/* Sparkle particle flying away */
+@keyframes sparkleFly {
+  0% {
+    opacity: 1;
+    transform: translate(0,0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--dx), var(--dy)) scale(0.1);
+  }
+}
+
+/* Form popping in */
+@keyframes formPop {
+  0% {
+    transform: scale(0.4);
+    opacity: 0;
+  }
+  70% {
+    transform: scale(1.1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.sparklePiece {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: radial-gradient(circle, white, yellow);
+  border-radius: 50%;
+  animation: sparkleFly 1s ease-out forwards;
+}
